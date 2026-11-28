@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Plasma Color Control
+GenericName=Display Color Settings
+Comment=Per-monitor digital vibrance, brightness, contrast, gamma, hue, temperature, RGB & DDC/CI controls for KDE Plasma 6 Wayland
+Exec=@BIN@/plasma-color-control
+Icon=io.github.geanyl17.plasma-color-control
+Categories=Qt;KDE;Settings;HardwareSettings;
+Keywords=color;colour;vibrance;saturation;gamma;brightness;contrast;hue;temperature;nvidia;amd;icc;monitor;wayland;
+Terminal=false
+StartupWMClass=Plasma Color Control

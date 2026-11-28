@@ -1,0 +1,26 @@
+#!/usr/bin/python3
+"""Entry point for Plasma Color Control (GUI + CLI)."""
+
+from __future__ import annotations
+
+import os
+import sys
+
+# Ensure sibling package directory is importable when symlinked into ~/.local/bin
+_HERE = os.path.dirname(os.path.realpath(__file__))
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
+
+from plasma_color_control.cli import run_cli
+
+
+def main() -> int:
+    code = run_cli()
+    if code is not None:
+        return code
+    from plasma_color_control.gui import run_gui
+    return run_gui()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

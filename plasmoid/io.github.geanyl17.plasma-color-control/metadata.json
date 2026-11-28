@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.geanyl17.plasma-color-control",
+    "Name": "Plasma Color Control",
+    "Description": "Per-monitor digital vibrance, brightness, contrast, gamma, and color presets for KDE Plasma 6 Wayland",
+    "Icon": "io.github.geanyl17.plasma-color-control",
+    "Category": "System Information",
+    "Authors": [{ "Name": "Geanyl" }],
+    "Version": "0.1.0",
+    "License": "MIT"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
