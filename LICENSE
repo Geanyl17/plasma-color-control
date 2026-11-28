@@ -1,6 +1,8 @@
 MIT License
 
 Copyright (c) 2026 Geanyl
+Portions and KWin 3D-CLUT ICC profile technique based on plasma-vibrance:
+Copyright (c) 2026 Matias Celiz (https://github.com/Celiz/plasma-vibrance)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

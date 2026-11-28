@@ -2,6 +2,8 @@
 
 NVIDIA Control Panel / AMD Adrenalin-style **per-monitor desktop color controls** for **KDE Plasma 6 on Wayland** — works on standard sRGB monitors, needs no hardware colorimeter, needs no root access or kernel modules, and persists across reboots natively through KWin.
 
+> **Credit:** Built on the KWin `B2A` 3D-CLUT ICC profile technique created by **Matias Celiz** in [Celiz/plasma-vibrance](https://github.com/Celiz/plasma-vibrance).
+
 ## Features
 
 - **Per-Monitor Color & Tone Controls**
@@ -80,9 +82,9 @@ Plasma Color Control generates a compact 25×25×25 3D-CLUT ICC v2 profile via `
 ./uninstall.sh
 ```
 
-## Acknowledgments
+## Credits & Acknowledgments
 
-Inspired by [Celiz/plasma-vibrance](https://github.com/Celiz/plasma-vibrance), which pioneered the KWin `B2A` 3D-CLUT ICC profile technique for gamma-space saturation on KDE Plasma 6 Wayland.
+Huge credit to **Matias Celiz** ([@Celiz](https://github.com/Celiz)), creator of [plasma-vibrance](https://github.com/Celiz/plasma-vibrance) (MIT License). The core technique that makes this possible on KDE Plasma 6 Wayland — generating a v2 `lut16Type` `B2A0`/`B2A1` 3D-CLUT ICC profile via `liblcms2` in gamma space and applying it through KWin with `preferAccuracy` — comes directly from his work on `plasma-vibrance`. Plasma Color Control builds on that foundation to add brightness, contrast, gamma, hue, color temperature, per-channel RGB gain/gamma, presets, and DDC/CI hardware controls.
 
 ## License
 

@@ -7,7 +7,8 @@ Builds an ICC v2 profile with a lut16Type B2A0/B2A1 pipeline using liblcms2:
      per-channel RGB gain, color temperature, hue rotation, digital vibrance)
   4. Output 1D tone curves: undo CLUT offset/span and clamp cleanly to [0, 1]
 
-Inspired by the KWin B2A 3D-CLUT technique pioneered by Celiz/plasma-vibrance.
+Based on the KWin B2A 3D-CLUT ICC profile technique by Matias Celiz
+(https://github.com/Celiz/plasma-vibrance, MIT License).
 """
 
 from __future__ import annotations
