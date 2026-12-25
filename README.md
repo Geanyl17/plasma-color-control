@@ -32,7 +32,7 @@ NVIDIA Control Panel / AMD Adrenalin-style **per-monitor desktop color controls*
 
 - **KDE Plasma 6** on **Wayland** (`kscreen-doctor`, KWin 6.1+)
 - **Python 3.10+** and **`liblcms2`** (already installed with KWin)
-- **PySide6** (or **PyQt6**) for the desktop window *(Fedora/Bazzite includes `python3-pyside6`)*
+- **PySide6** (or **PyQt6**) for the desktop window. If the system has neither, the app installs its own private copy in `~/.local/share/plasma-color-control/venv` (needs internet once, and again if a system update changes the Python version)
 - *(Optional)* **`ddcutil`** for the Hardware (DDC/CI) tab
 
 ## Installation

@@ -17,6 +17,12 @@ cp -r plasma_color_control "$INSTALL_DIR/plasma_color_control"
 install -m 755 plasma-color-control "$INSTALL_DIR/plasma-color-control"
 ln -sf "$INSTALL_DIR/plasma-color-control" "$BIN_DIR/plasma-color-control"
 
+# Qt bindings for the window (private copy, only if the system has none)
+if ! PYTHONPATH="$INSTALL_DIR" /usr/bin/python3 -c \
+    'import sys; from plasma_color_control import qt_env as q; q.has_qt() or q.venv_works() or q.install_venv(); sys.exit(not (q.has_qt() or q.venv_works()))'; then
+    echo "Could not install Qt bindings now; the app will retry when you open it." >&2
+fi
+
 # Desktop entry & icon
 sed "s|@BIN@|$BIN_DIR|" "share/applications/${APP_ID}.desktop.in" > "$APPS_DIR/${APP_ID}.desktop"
 install -m 644 "share/icons/hicolor/scalable/apps/${APP_ID}.svg" "$ICON_DIR/${APP_ID}.svg"

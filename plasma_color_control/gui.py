@@ -335,7 +335,7 @@ class MonitorPanel(QWidget):
             row.valueCommitted.connect(self._on_software_changed)
             tone_lay.addWidget(row)
         tone_lay.addStretch(1)
-        self.subtabs.addTab(tone_page, "Color & Tone")
+        self.subtabs.addTab(tone_page, "Color && Tone")
 
         # --- Tab 2: RGB Channels ---
         rgb_page = QWidget()
